@@ -5,12 +5,6 @@ In the game, players embody a space marine of the assault variety who makes a de
 * Health
   * Simple health counter.
   * Determine if we want armor, shields or whatever to consider.
-* Jetpack
-  * How does it operate? Select a general island and leap to it? Simply jump and then maneuver to where you can reach?
-  * Jump Distance
-    * Determine min/max distances
-  * Jetpack Recharge
-    * Determine recharge time formula. Static, dynamic based on fuel spent, etc.
 
 More to be determined (?)
 
