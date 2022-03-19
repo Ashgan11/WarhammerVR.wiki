@@ -1,7 +1,9 @@
 # Overview
 This is a to-be-expanded section to discuss the details of jetpack jumping.
 
-How does it operate? Select a general island and leap to it? Simply jump and then maneuver to where you can reach?
+# Questions To Resolve
+* How does target selection work? How do I pick an island to jump to?
+* How do we visualize what islands are in range, as well as their fuel cost?
 
 # Modes of Use
 ## Variant 1
@@ -12,6 +14,7 @@ How does it operate? Select a general island and leap to it? Simply jump and the
 * Jumps consume fuel proportional to their distance.
 * Jetpack constantly recharging.
 * No cooldown, jumps only check if enough fuel is present to execute.
+  * Could introduce a minimum charge/cd period if it feels necessary, e.g. 25% charge spent on ignition, 1% per distance
 * More flexible, risk/reward mechanism
 
 # Variables
