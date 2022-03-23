@@ -33,6 +33,10 @@ To be determined: What types of enemies exist? E.g. Hormagaunt (Melee) / Termaga
 
 ![Genestealer - Profile](https://cdn.discordapp.com/attachments/954740733313708062/956188429547372594/250.png)
 
+# Features
+* Enemies should have a couple of weak spots on them for the gunplay.
+* Weak spots could be indicated on the model (exposed flesh without exoskeleton) or more as a UI element (tactical scanner?)
+
 # Programmer's Notes
 * All enemy actors should inherit from Enemy_Base.
 * Use regular Unreal ApplyDamage() functions to deal damage and cause knockback to actors.
