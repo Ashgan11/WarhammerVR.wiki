@@ -11,7 +11,7 @@ Game_Blueprints is, again, divided into sub-categories that should be respected 
 This folder is for all unfinished / in-development code, level and art assets to be placed into. Use the categories that are in place or, if you are working on a feature that isn't listed, simply create a new one with the same structure inside here. Every sub-category (such as Character, Game_AI, etc.) should have a Blueprints and TestMaps folder to separate level assets from blueprints. If you have art assets that need to be tested, use an Art folder as well.
 # Development Procedure
 When developing new features, we proceed as follows:
-* Create blueprints, maps, etc. as needed in the appropriate sub-folder of Testing_Mechanics.
+* Duplicate Template folder inside Testing_Mechanics and change the top name from Template to whatever your feature is.
 * During meeting, we figure out if the feature is ready for deployment or not.
 * If it is, we move it to the Game and/or Art folders (as appropriate).
 * If not, they remain where they are until further development occurs.
