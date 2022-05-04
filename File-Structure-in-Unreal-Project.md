@@ -15,3 +15,5 @@ When developing new features, we proceed as follows:
 * During meeting, we figure out if the feature is ready for deployment or not.
 * If it is, we move it to the Game and/or Art folders (as appropriate).
 * If not, they remain where they are until further development occurs.
+# Style Guide
+Please refer to the [following URL](https://github.com/Allar/ue5-style-guide#anc=) when naming your files. Ignore the file structure they suggest, although it is interesting to consider adopting in the future.
